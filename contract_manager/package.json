@@ -266,7 +266,7 @@
     "@ton/ton": "^15.1.0",
     "@types/yargs": "catalog:",
     "aptos": "^1.5.0",
-    "axios": "^0.24.0",
+    "axios": "^0.30.3",
     "bs58": "^5.0.0",
     "extract-files": "^13.0.0",
     "fuels": "catalog:",
