@@ -44,7 +44,7 @@
     "quicktype": "^23.0.76"
   },
   "dependencies": {
-    "bn.js": "^5.2.1"
+    "bn.js": "^5.2.3"
   },
   "engines": {
     "node": ">=22.14.0"

@@ -32,7 +32,7 @@
     "@solana/web3.js": "^1.73.0",
     "@sqds/mesh": "^1.0.6",
     "@tanstack/react-table": "^8.7.6",
-    "axios": "^1.4.0",
+    "axios": "^0.30.3",
     "copy-to-clipboard": "^3.3.3",
     "gsap": "^3.11.4",
     "message_buffer": "workspace:^",
@@ -45,7 +45,7 @@
     "sharp": "^0.33.4",
     "use-debounce": "^9.0.2",
     "web3": "^4.8.0",
-    "yaml": "^2.1.1",
+    "yaml": "^2.8.3",
     "zod": "^3.23.8"
   },
   "devDependencies": {
